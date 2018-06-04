@@ -13,7 +13,7 @@ The primary target is IT students, but the tool should also be usable for others
 
 Using continuous integration (CI) and continuous deployment (CD) in the project to
 provide knowledge, that can be shared with businesses in form of a best practice manual.
-See (CI and CD for small businesses)[CI and CD for small businesses].
+See [CI and CD for small businesses](CI and CD for small businesses).
 
 ## Hands on experience for teachers
  
