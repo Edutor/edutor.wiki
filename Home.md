@@ -8,6 +8,7 @@ The project has three focuses:
 
 Create a working tool to automatically evaluate assignments with useful feedback.
 The primary target is IT students, but the tool should also be usable for others.
+See [The Edutor Product](https://github.com/Edutor/edutor/wiki/The-Edutor-product)
 
 ## Facilitate cooperation with businesses
 
