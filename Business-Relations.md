@@ -7,3 +7,7 @@ Also Praqma can help the team with CI and CD knowledge as well as they may harve
 in using CI and CD in small business scale projects. 
 
 ### Rigshospitalet
+
+Rigshospitalet uses a lot of electronic tests to ensure knowledge of protocols.
+Rigshospitalet would like a no-bull-shit tool create and execute such tests,
+and would like to participate in the development with requirements and user experience feedback. 
